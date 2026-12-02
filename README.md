@@ -12,7 +12,7 @@ A modern, responsive food discovery and ordering web application built with Vite
 - **Framework:** Vite.js
 - **Styling:** Tailwind CSS, shadcn/ui
 - **Language:** TypeScript
-- **Deployment:** Vercel
+- **Deployment:** [Vercel](https://vercel.com)
 
 ## 🤖 AI-Assisted Development Workflow
 *Built using AI-assisted engineering to accelerate UI prototyping while maintaining manual control over component structure and state management.*
