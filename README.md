@@ -4,9 +4,9 @@ A modern, responsive food discovery and ordering web application built with Vite
 🔗 **[Live Demo](https://foodsy.vercel.app)**
 
 ## ✨ Key Features
-- **Menu & Dish Discovery:**
-- **Interactive Cart & Order Flow:**
-- **Responsive Design:**
+- **Menu & Dish Discovery**
+- **Interactive Cart & Order Flow**
+- **Responsive Design**
 
 ## 🛠️ Tech Stack
 - **Framework:** Vite.js
